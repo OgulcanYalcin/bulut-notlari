@@ -1,0 +1,12 @@
+[
+  {"id": 1, "konu": "Genel", "baslik": "Bulut bilişim nedir?", "metin": "Sunucu, depolama ve veritabanı gibi kaynakları satın almak yerine internet üzerinden kiralayıp kullandığın kadar ödemektir."},
+  {"id": 2, "konu": "AWS", "baslik": "EC2", "metin": "EC2 (Elastic Compute Cloud), AWS üzerinde dakikalar içinde sanal sunucu açmanı sağlar."},
+  {"id": 3, "konu": "AWS", "baslik": "Free Tier koşulsuz değildir", "metin": "Ücretsiz kullanım belirli sunucu tipleri ve aylık limitlerle sınırlıdır. Limiti aşınca ücret çıkabilir."},
+  {"id": 4, "konu": "Ağ", "baslik": "VPC", "metin": "VPC, bulutta sana ayrılmış sanal bir ağdır. Subnet, route table ve security group ile yönetilir."},
+  {"id": 5, "konu": "Ağ", "baslik": "Public ve Private IP", "metin": "Public IP internetten erişilebilir adrestir; private IP sadece bulutun iç ağında geçerlidir."},
+  {"id": 6, "konu": "DNS", "baslik": "DNS'in görevi", "metin": "DNS, alan adlarını IP adreslerine çevirir; internetin telefon rehberi gibi çalışır."},
+  {"id": 7, "konu": "Güvenlik", "baslik": "SSH'ı herkese açma", "metin": "Security group veya firewall kuralında SSH (22) portunu sadece kendi IP adresine aç."},
+  {"id": 8, "konu": "Maliyet", "baslik": "İş bitince kapat", "metin": "Kullanmadığın sunucuyu durdurmak yetmez; ödev bitince sonlandır ve disk kalmadığını kontrol et."},
+  {"id": 9, "konu": "Serverless", "baslik": "Sunucusuz çalışma", "metin": "Cloudflare Workers gibi servislerde sunucu yönetmezsin; kod isteğe göre dünyanın her yerinde çalışır."},
+  {"id": 10, "konu": "Ölçeklenme", "baslik": "Auto Scaling", "metin": "Trafik artınca sunucu sayısını otomatik artırır, azalınca azaltır; böylece hem performans hem maliyet korunur."}
+]

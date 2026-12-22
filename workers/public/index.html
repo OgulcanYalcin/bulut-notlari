@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ana Sayfa – Oğulcan Yalçın</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header>
+    <div class="wrap">
+        <a class="logo" href="/">Bulut<span>Notları</span></a>
+        <nav>
+            <a href="/" class="aktif">Ana Sayfa</a>
+            <a href="/hakkinda" >Hakkında</a>
+            <a href="/api/ipuclari">API</a>
+        </nav>
+    </div>
+</header>
+
+<main class="wrap">
+    <section class="hero">
+    <h1>Bulut Notları</h1>
+    <p>Tech Istanbul bulut bootcamp'inde öğrendiklerimi kısa notlar hâlinde topladığım küçük bir proje.
+       Notlar bir JSON API üzerinden geliyor; aşağıdaki butonla rastgele bir not çekebilirsin.</p>
+    <div class="ipucu-kutu" id="ipucu"></div>
+    <button class="btn" id="yeni-ipucu">Yeni ipucu getir</button>
+</section>
+
+<h2>Tüm notlar</h2>
+<div class="grid" id="liste"></div>
+</main>
+
+<footer>
+    Oğulcan Yalçın · Tech Istanbul Bulut Teknolojileri Eğitimi · Ödev 03<br>
+    Bu sayfa şu anda <span class="platform">Cloudflare Workers (JavaScript)</span> üzerinde çalışıyor.
+</footer>
+<script src="/js/app.js"></script>
+</body>
+</html>
